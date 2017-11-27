@@ -1,4 +1,15 @@
-| Icon | Function |
+## The Homepage
+
+## The Navigation Panel
+
+
+## The Chopping Block
+
+This area of the UI shows the entities relevant to the tab selected in the Navigation Panel, and it is the area that you will be operating within the majority of the time.
+
+The following is a list of buttons you will see on many pages within the UI and their functions:
+
+| _Icon_ | _Function_ |
 | - | - |
 | ![](https://github.com/krittergit/kritterwiki/blob/master/Approve%20Icon.PNG) | Approve | 
 | ![](https://github.com/krittergit/kritterwiki/blob/master/Reject%20Icon.PNG) | Reject | 
