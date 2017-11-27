@@ -1,1 +1,1 @@
-_**©2017 Kritter Software Technology**_
+_**Copyright © 2013-2017 Kritter Software Technology**_
