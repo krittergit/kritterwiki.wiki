@@ -1,13 +1,34 @@
 ## The Homepage
+![](https://github.com/krittergit/kritterwiki/blob/master/UIHome%20-%20Copy.PNG)
 
 ## The Navigation Panel
+This panel bundles all the UI features into simpler blocks for easy platform management. Clicking on any of the options gives you more sections of the UI to access.
 
+![](https://github.com/krittergit/kritterwiki/blob/master/NavigationPanel.PNG)
+
+_**Account**_: Add/Manage advertisers, publishers, campaigns, ads, and sites.
+
+_**Insertion Orders**_: Add funds to an advertiser account.
+
+_**Operations**_: Approve advertisers, publishers, ads, creatives, and sites.
+
+_**Reporting**_: Slice and dice data and schedule custom queries.
+
+_**Log**_: Extract log-level data for further analysis
+
+_**MetaAdmin**_: Map ISPs to reduce redundancy and approve external sites and manage sites not on board the platform.
+
+_**SSPAdmin**_: Rank API demand partners to allocate inventory.
+
+_**TechAdmin**_: Set up custom request log queries.
+
+_**PMP**_: Set up a private marketplace for your advertiser and publisher.
 
 ## The Chopping Block
 
 This area of the UI shows the entities relevant to the tab selected in the Navigation Panel, and it is the area that you will be operating within the majority of the time.
 
-The following is a list of buttons you will see on many pages within the UI and their functions:
+The following is a list of buttons you will see on many pages within the UI, and their functions:
 
 | _Icon_ | _Function_ |
 | - | - |
