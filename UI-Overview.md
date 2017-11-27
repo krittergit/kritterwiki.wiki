@@ -1,8 +1,12 @@
 ## The Homepage
+1. The UTC Clock
+1. The Navigation Panel
+1. The Chopping Block
+
 ![](https://github.com/krittergit/kritterwiki/blob/master/UIHome%20-%20Copy.PNG)
 
 ## The Navigation Panel
-This panel bundles all the UI features into simpler blocks for easy platform management. Clicking on any of the options gives you more sections of the UI to access.
+This panel bundles all the UI features into simpler blocks for easy platform management. Clicking on any of the tab options gives you more sections of the UI to access.
 
 ![](https://github.com/krittergit/kritterwiki/blob/master/NavigationPanel.PNG)
 
