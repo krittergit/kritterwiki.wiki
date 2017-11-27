@@ -9,5 +9,3 @@ In this space, you will find multiple articles walking you through different fea
 
 | Ad-Network  | Demand-side Platform  | Supply-side Platform  | Data Management Platform  |
 | ------------- | ------------- | ------------- |------------- |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Content Cell  | Content Cell  | Content Cell  | Content Cell  |
