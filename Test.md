@@ -1,7 +1,7 @@
 [Home](https://github.com/krittergit/kritterwiki/wiki/Kritter-User-Guide)
 
-[[my internal link|internal-ref]]
+[[my internal link|blahblah]]
 
-# internal-ref
+## blahblah
 
 blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah blah 
