@@ -5,7 +5,7 @@
 
 ![](https://github.com/krittergit/kritterwiki/blob/master/UIHome%20-%20Copy.PNG)
 
-## The Navigation Panel
+# The Navigation Panel
 This panel bundles all the UI features into simpler blocks for easy platform management. Clicking on any of the tab options gives you more sections of the UI to access.
 
 ![](https://github.com/krittergit/kritterwiki/blob/master/NavigationPanel.PNG)
@@ -28,7 +28,7 @@ _**TechAdmin**_: Set up custom request log queries.
 
 _**PMP**_: Set up a private marketplace for your advertiser and publisher.
 
-## The Chopping Block
+# The Chopping Block
 
 This area of the UI shows the entities relevant to the tab selected in the Navigation Panel, and it is the area that you will be operating within the majority of the time.
 
