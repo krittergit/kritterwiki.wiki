@@ -32,6 +32,7 @@ _**PMP**_: Set up a private marketplace for your advertiser and publisher.
 
 This area of the UI shows the entities relevant to the tab selected in the Navigation Panel, and it is the area that you will be operating within the majority of the time.
 
+### Icons
 The following is a list of buttons you will see on many pages within the UI, and their functions:
 
 | _Icon_ | _Function_ |
@@ -44,3 +45,7 @@ The following is a list of buttons you will see on many pages within the UI, and
 | ![](https://github.com/krittergit/kritterwiki/blob/master/View%20Icon.PNG) | View | 
 | ![](https://github.com/krittergit/kritterwiki/blob/master/Stats%20Icon.PNG) | Statistics | 
 | ![](https://github.com/krittergit/kritterwiki/blob/master/Budget%20Icon.PNG) | Add Budget | 
+
+### Search
+You can also use the Search bars at the top of tables and lists to easily find the entries needed.
+![](https://github.com/krittergit/kritterwiki/blob/master/SearchBar.JPG)
