@@ -1,4 +1,4 @@
-## The Homepage
+# The Homepage
 1. The UTC Clock
 1. The Navigation Panel
 1. The Chopping Block
